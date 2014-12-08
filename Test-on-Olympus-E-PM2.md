@@ -19,3 +19,12 @@ In this case we have a DNG from DNG converter and one from Lightroom.
 
 |ColorMatrix1|1|2|3|
 |---|---:|---:|---:|
+|R|-0.028100|0.080700|0.261300|
+|G|-0.365000|0.970000|0.139200|
+|B|1.402400|-0.359700|0.011600|
+
+|ColorMatrix2|1|2|3|
+|---|---:|---:|---:|
+|R||||
+|G||||
+|B||||
