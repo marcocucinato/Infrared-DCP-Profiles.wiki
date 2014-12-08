@@ -29,4 +29,4 @@ these are the matrices in RedBlueSwap dcp files
 |G|-0.287300|1.069700|0.251300|
 |R|**0.796800**|**-0.256500**|**-0.063600**|
 
-in theis test, the RedSwapBlue dcp have matrices with R and B channels swapped, compared to the original one.
+in this test, the RedSwapBlue dcp have matrices with R and B channels swapped, compared to the original one.
