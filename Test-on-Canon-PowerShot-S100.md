@@ -1,6 +1,6 @@
 this is the first test, done on a DNG created from a Canon PowerShot S100 via Lightroom.
 
-Original Color Matrices are:
+#Original Color Matrices
 
 |ColorMatrix1|1|2|3|
 |---|---|---|---|
@@ -14,3 +14,5 @@ Original Color Matrices are:
 |G|-0.287300|1.069700|0.251300|
 |B|0.018000|0.066700|0.421100|
 
+#Swapped Color Matrices
+these are the matrices in RedBlueSwap dcp files
