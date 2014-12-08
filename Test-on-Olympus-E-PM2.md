@@ -42,3 +42,8 @@ In this case we have a DNG from DNG converter and one from Lightroom.
 |B|-0.062700|0.142700|0.543800|
 |G|-0.288700|1.072500|0.249600|
 |R|0.838000|-0.263000|-0.063900|
+
+In this case, the RedBlueSwap matrices do not correspond at all with the original DNG matrices.
+
+
+
