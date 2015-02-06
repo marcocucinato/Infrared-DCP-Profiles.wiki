@@ -16,7 +16,7 @@ For example, to reach 300°K, we must interpolate the current ColorMatrix values
 
 # Hypotesis: change the CalibrationIlluminant indexes
 
-Another way to work would be just to change the Illuminant A values (by interpolating as above) and then defining that ColorMatrix as a Custom Illuminant, but in that case we would hit the hard limitation of the Color temp cursor, which cannot go under 2000°K.
+Another way to work would be just to change the Illuminant A values (by interpolating as above) and then defining that ColorMatrix as a Custom Illuminant, but in that case we would hit the hard limitation of the Color temp cursor, which cannot go under 2000°K.(in other world, even giving a 0-100000°K range to the two matrixes, ACR and LR will still operate between 2000°K and 50000°K).
 
 [1] https://forums.adobe.com/thread/662040
 
